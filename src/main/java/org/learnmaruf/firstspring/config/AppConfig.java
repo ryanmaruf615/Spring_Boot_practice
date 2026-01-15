@@ -8,8 +8,10 @@ import org.learnmaruf.firstspring.Desktop;
 @Configuration
 public class AppConfig {
 
+   // @Bean(name = "com2")
     @Bean
     public Desktop desktop() {
         return new Desktop();
     }
+
 }
