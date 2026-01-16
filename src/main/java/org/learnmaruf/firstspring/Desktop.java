@@ -3,7 +3,7 @@ package org.learnmaruf.firstspring;
 public class Desktop implements Computer {
 
     public  Desktop() {
-        System.out.println("Desktop  Objected Created");
+        System.out.println("Desktop  Object Created");
     }
     @Override
     public void compile() {
